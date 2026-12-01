@@ -6,7 +6,7 @@
 <p align="center">$\color{#e28d53}{\textsf{ this took too long omg }}$
   
 <p align="center"><img src="https://64.media.tumblr.com/6fa7fab3166adaabd88acf8d22757570/34a2008c2866eb1b-32/s2048x3072/31d16531286c86be9754ee7a2bad28dbbf236596.pnj" width="600"> 
-    <p align="center"> <img src="https://komarev.com/ghpvc/?username=C4PTIVATED&color=f59029&label=♡Olipops"> </p> 
+    <p align="center"> <img src="https://komarev.com/ghpvc/?username=C4PTIVATED&color=f59029&label=ㅤ<ㅤOlipopsㅤ3ㅤ"> </p> 
 
   
 
