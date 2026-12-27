@@ -1,5 +1,5 @@
 > $\color{#f59029}{\textsf{ Pfp and gif : ME!!!!!! . Dividers : @uzmacchiato on tumblr }}$
-    <p align="center"> <img src="https://komarev.com/ghpvc/?username=C4PTIVATED&color=f59029&label=ㅤ<ㅤOlipopsㅤ3ㅤ"> </p> 
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=C4PTIVATED&color=f59029&label=ㅤ<ㅤOlipopsㅤ3ㅤ"> </p> 
 
 <p align="center"><img src="https://file.garden/Z1RDrf5S-wyca2lu/oli_empires2.gif" width="300"> 
   
